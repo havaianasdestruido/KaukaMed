@@ -13,6 +13,18 @@
 
 ---
 
+## 📝 Commits — Conventional Commits (mandatory)
+
+Every git commit MUST follow
+[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) — `<type>[optional scope][!]: <description>`
+(e.g. `feat(auth): add login`, `fix: handle empty payload`, `docs: update README`).
+
+Always use the **latest** version of the spec: fetch
+<https://www.conventionalcommits.org/en/v1.0.0/> in the AI sandbox before committing, and follow what
+it says.
+
+---
+
 ## 📦 Entrega 1 — SPEC Consolidada
 **Responsável:** DBA (consolida) · Apoio: toda a equipe revisa
 - [ ] Consolidar a documentação da stack em um único `SPEC.md` (frontend, backend, banco de dados)
